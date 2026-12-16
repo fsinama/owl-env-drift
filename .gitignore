@@ -6,3 +6,5 @@ coverage/
 .env
 .env.*
 !.env.example
+!test/fixtures/.env
+!test/fixtures/.env.*
